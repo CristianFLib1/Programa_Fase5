@@ -1,0 +1,25 @@
+#Nombre: Cristian Fernando Libreros Osorio
+#Grupo: 559
+#Programa: Ingenieria Electrónica
+#Centro: Zona Centro Sur
+
+Equipo=[
+    ["José",8,8,9,8,7],
+    ["Alejandra", 9,9,8,8,8],
+    ["Jair",7,7,7,8,8],
+    ["Juan",8,8,8,8,9]
+]
+
+def suma_horas(recurso):
+    return sum(recurso[1:])
+
+def clasificar_jornada(total_horas):
+    if total_horas > 40:
+        return "Sobretiempo"
+    else:
+        return "Horario estándar"
+    
+for recurso in Equipo:
+    total_horas = suma_horas(recurso)
+    jornada = clasificar_jornada(total_horas)
+    print(f"{recurso[0]}: {total_horas} horas - {jornada}")
